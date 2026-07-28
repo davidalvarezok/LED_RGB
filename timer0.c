@@ -2,6 +2,7 @@
 #include <avr/interrupt.h>
 #include "timer0.h"
 
+volatile uint8_t red_strength = 0;
 //variable para generar un flag cada 10ms
 volatile uint8_t flag_10ms = 0;
 
