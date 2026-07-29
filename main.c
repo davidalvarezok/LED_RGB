@@ -64,7 +64,7 @@ void MEF(uint16_t total_ticks) {
            break;
         case ALTO: 
            porcentaje_intensidad = 100; //maximo
-           if (ticks_fase >= 10) { //10 ticks en fase = 1 seg 
+           if (ticks_fase >= 100) { //100 ticks en fase = 1 seg 
               ticks_fase = 0;
               estado = BAJADA;
            }
